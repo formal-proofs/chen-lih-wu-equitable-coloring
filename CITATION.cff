@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+title: Chen–Lih–Wu equitable coloring
+message: "The preferred citation is the accompanying paper."
+authors:
+  - given-names: Ilkyoo
+    family-names: Choi
+  - given-names: Kamil
+    family-names: Sieniawski
+repository-code: https://github.com/formal-proofs/chen-lih-wu-equitable-coloring
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: A proof of the Chen–Lih–Wu conjecture on equitable coloring
+  journal: arXiv
+  year: 2026
+  url: https://arxiv.org/abs/2612.18726
+  authors:
+    - given-names: Ilkyoo
+      family-names: Choi
+    - given-names: Kamil
+      family-names: Sieniawski
